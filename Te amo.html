@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solo para ti, mi amor</title>
+    <style>
+        body {
+            background-color: #121212;
+            color: #e0e0e0;
+            font-family: 'Georgia', serif;
+            display: flex;
+            flex-direction: column; /* Cambiado a columna para apilar fotos y texto */
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            text-align: center;
+            margin: 0;
+            overflow: hidden;
+            padding: 20px; /* Añadido un poco de padding */
+            box-sizing: border-box; /* Para que el padding no afecte el ancho total */
+        }
+
+        .photo-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap; /* Permite que las fotos salten de línea si no caben */
+            gap: 15px; /* Espacio entre las fotos */
+            margin-bottom: 40px; /* Espacio entre las fotos y el texto */
+            opacity: 0;
+            animation: fadeIn 2s ease-in forwards; /* Animación para que aparezcan las fotos */
+            animation-delay: 0.5s; /* Retraso para la aparición de las fotos */
+        }
+
+        .photo-container img {
+            width: 150px; /* Tamaño de cada foto */
+            height: 150px;
+            object-fit: cover; /* Asegura que la imagen cubra el espacio sin deformarse */
+            border-radius: 10px; /* Esquinas redondeadas para las fotos */
+            border: 2px solid #ff8a80; /* Borde sutil */
+            box-shadow: 0 0 15px rgba(255, 138, 128, 0.4); /* Sombra suave */
+        }
+
+        .message-container {
+            width: 90%;
+            max-width: 600px;
+            /* No necesitamos fadeIn aquí, ya que el body ya lo hace o las frases individuales */
+        }
+
+        .message-container h1 {
+            color: #ff8a80;
+            font-size: 2.5em;
+            margin-bottom: 30px;
+            animation: slideIn 2s ease-out;
+            animation-delay: 2.5s; /* Retraso para que el título aparezca después de las fotos */
+            opacity: 0; /* Empieza invisible */
+            animation-fill-mode: forwards; /* Mantiene el estado final de la animación */
+        }
+
+        .phrase {
+            font-size: 1.4em;
+            margin: 25px 0;
+            opacity: 0;
+            animation: fadeIn 1s ease-in forwards;
+        }
+        
+        /* Retraso para que cada frase aparezca después de la anterior y después del título */
+        .phrase:nth-child(1) { animation-delay: 4.5s; } /* Empieza después del título */
+        .phrase:nth-child(2) { animation-delay: 6s; }
+        .phrase:nth-child(3) { animation-delay: 7.5s; }
+        .phrase:nth-child(4) { animation-delay: 9s; }
+        .phrase:nth-child(5) { animation-delay: 10.5s; }
+        .phrase:nth-child(6) { animation-delay: 12s; }
+        .phrase:nth-child(7) { animation-delay: 13.5s; }
+        .phrase:nth-child(8) { animation-delay: 15s; }
+        .phrase:nth-child(9) { animation-delay: 16.5s; }
+        .phrase:nth-child(10) { animation-delay: 18s; }
+        .phrase:nth-child(11) { animation-delay: 19.5s; }
+        .phrase:nth-child(12) { animation-delay: 21s; }
+        .phrase:nth-child(13) { animation-delay: 22.5s; }
+        .phrase:nth-child(14) { animation-delay: 24s; }
+        .phrase:nth-child(15) { animation-delay: 25.5s; }
+
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes slideIn {
+            from { transform: translateY(-30px); opacity: 0; } /* Ajustado el desplazamiento */
+            to { transform: translateY(0); opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+    <div class="photo-container">
+        <img src="1.jpg" alt="Corazon1">
+        <img src="2.jpg" alt="Mi Te amo 2">
+        <img src="3.jpg" alt="Mi Mi preciosa3">
+        <img src="4.jpg" alt="Mi Mi vida 4">
+        <img src="5.jpg" alt="Mi Preciosa 5">
+    </div>
+
+    <div class="message-container">
+        <h1>Mi amor...</h1>
+        <p class="phrase">Eres la niña de mis ojos.</p>
+        <p class="phrase">Mi mirada ha recuperado su brillo por ti.</p>
+        <p class="phrase">Eres la dueña de mi corazón.</p>
+        <p class="phrase">Devolviste la luz a mi vida.</p>
+        <p class="phrase">Amo cada detalle de ti.</p>
+        <p class="phrase">Me encantan tus cachetitos.</p>
+        <p class="phrase">Amo el brillo de tus ojitos.</p>
+        <p class="phrase">Adoro tus ojitos hermosos.</p>
+        <p class="phrase">Me encanta tu forma de ser.</p>
+        <p class="phrase">Eres la niña de mis sueños.</p>
+        <p class="phrase">Eres el motivo de mi sonrisa.</p>
+        <p class="phrase">Tu luz ilumina mi camino.</p>
+        <p class="phrase">Cada momento a tu lado es mi lugar favorito.</p>
+        <p class="phrase">Eres mi paz en medio del caos.</p>
+        <p class="phrase">Te amo, hoy y siempre.</p>
+    </div>
+</body>
+</html>
